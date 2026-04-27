@@ -1,0 +1,35 @@
+# ---- OS / Editor ----
+.DS_Store
+Thumbs.db
+.vscode/
+
+# ---- Build artifacts (current project) ----
+*.o
+*.obj
+*.exe
+*.a
+*.lib
+*.exp
+*.pdb
+*.ipdb
+*.iobj
+
+# ---- CMake generated ----
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+CPackConfig.cmake
+CPackSourceConfig.cmake
+CTestTestfile.cmake
+DartConfiguration.tcl
+Makefile
+
+# ---- N-API addon generated ----
+napi/node_modules/
+napi/build/
+napi/*.node
+
+# ---- npm logs ----
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*

@@ -17,7 +17,7 @@ def task2():
         _matrix.set_pixel_brightness(xRound,yRound,Brigntenss)
         _os.sleep_s(0.01)
 
-def task3()
+def task3():
     _motor.pair(0,4)
     while True:
         _motor.mov_yaw_angle(90)
